@@ -14,7 +14,7 @@
 <p>
 
 
-- 🧑🏽‍💻 AI Coach @Bank BCA
+- 🧑🏽‍💻 AI Coach @Bank Central Asia (BCA)
 - 🏫 Bachelor of Computer Science, BINUS University
 - 🌐 Check My Portfolio Website: [luthfidi.dev](https://luthfidi.dev)
 
