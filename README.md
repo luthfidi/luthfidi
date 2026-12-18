@@ -14,9 +14,9 @@
 <p>
 
 
-- 🧑🏽‍💻 Full Stack Developer
+- 🧑🏽‍💻 AI Coach @Bank BCA
 - 🏫 Bachelor of Computer Science, BINUS University
-- 🌐 Check My Portfolio Website: [luthfidi-space.vercel.app](https://luthfidi-space.vercel.app)
+- 🌐 Check My Portfolio Website: [luthfidi.dev](https://luthfidi.dev)
 
 
 <div align="center">
